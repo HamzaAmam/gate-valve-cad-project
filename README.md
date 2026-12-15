@@ -25,6 +25,14 @@ A full gate valve built in Creo Parametric: every part modeled and drawn, assemb
 
 ![Displacement plot of the valve body](images/gate-valve-static.jpg)
 
+Stainless steel body, ends fixed, fluid pressure on the inner walls plus gravity. **Max displacement: 6.08 × 10⁻⁴ mm**, at the top of the bonnet.
+
+## Thermal analysis of the valve body
+
+![Temperature plot of the valve body](images/gate-valve-thermal.jpg)
+
+Steady-state study with hot fluid on the inner surface. **Temperature range: 28.0 °C to 29.4 °C**, hottest at the bore and falling off toward the flanges and bonnet.
+
 ## 3D-printed handwheel
 
 ![3D-printed handwheel](images/gate-valve-print.jpg)
